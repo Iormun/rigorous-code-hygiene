@@ -1,0 +1,3 @@
+interface:
+  display_name: "Rigorous Code Hygiene"
+  short_description: "Audit comments and simplify code safely"
